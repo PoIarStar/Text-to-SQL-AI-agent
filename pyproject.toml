@@ -1,0 +1,20 @@
+[project]
+name = "text-to-sql-ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "PolarStar", email = "107398572+PoIarStar@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.2",
+    "langchain>=1.5.2",
+]
+
+[project.scripts]
+text-to-sql-ai-agent = "text_to_sql_ai_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
